@@ -219,11 +219,8 @@ async function handleWebsiteIcon(env: Env, host: string, fallbackMode: 'default'
 
   const encodedHost = encodeURIComponent(normalizedHost);
   const requestHeaders = { 'User-Agent': 'NodeWarden/1.0' };
+  // Machon Shilo fork: favicon.im removed so saved-site hostnames go only to Bitwarden's icon service.
   const upstreamSources: IconSource[] = [
-    {
-      url: `https://favicon.im/zh/${encodedHost}?larger=true&throw-error-on-404=true`,
-      headers: requestHeaders,
-    },
     {
       url: `https://icons.bitwarden.net/${encodedHost}/icon.png`,
       rejectImage: {

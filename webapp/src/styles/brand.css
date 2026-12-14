@@ -1,0 +1,64 @@
+/* Machon Shilo brand layer. Loaded last so it overrides the upstream NodeWarden look. */
+:root {
+  --font-serif: ui-serif, Georgia, Cambria, 'Times New Roman', Times, serif;
+  --brand-ink: #162456;
+}
+
+:root[data-theme='dark'] {
+  --brand-ink: var(--text);
+}
+
+/* Text wordmark replaces the upstream masked SVG wordmark. */
+.brand-wordmark,
+.standalone-brand-wordmark,
+.not-found-wordmark {
+  width: auto;
+  aspect-ratio: auto;
+  background: none;
+  mask: none;
+  -webkit-mask: none;
+  font-family: var(--font-serif);
+  font-weight: 600;
+  letter-spacing: -0.01em;
+  line-height: 1.1;
+  white-space: nowrap;
+  color: var(--brand-ink);
+}
+
+.brand-wordmark {
+  font-size: 22px;
+}
+
+.standalone-brand-wordmark {
+  font-size: 30px;
+}
+
+.not-found-wordmark {
+  font-size: 32px;
+}
+
+.brand-wordmark-product {
+  font-weight: 400;
+  color: var(--muted);
+}
+
+@media (max-width: 640px) {
+  .standalone-brand-wordmark,
+  .not-found-wordmark {
+    font-size: 24px;
+  }
+}
+
+/* The coin logo is navy on transparent; render it white on dark surfaces. */
+.brand-logo,
+.standalone-brand-logo,
+.not-found-logo {
+  filter: none;
+}
+
+:root[data-theme='dark'] .brand-logo,
+:root[data-theme='dark'] .standalone-brand-logo,
+:root[data-theme='dark'] .not-found-logo {
+  filter: brightness(0) invert(1);
+  opacity: 0.92;
+}

@@ -242,8 +242,8 @@
 
   .mobile-tab.active {
     color: var(--primary-strong);
-    background: linear-gradient(135deg, rgba(37, 99, 235, 0.16), rgba(59, 130, 246, 0.08));
-    box-shadow: 0 8px 18px rgba(37, 99, 235, 0.08);
+    background: linear-gradient(135deg, rgba(42, 64, 138, 0.16), rgba(42, 64, 138, 0.08));
+    box-shadow: 0 8px 18px rgba(42, 64, 138, 0.08);
   }
 
   .vault-grid {
@@ -331,7 +331,7 @@
   }
 
   .mobile-sidebar-sheet .tree-btn.active {
-    background: #eef4ff;
+    background: #f3f5fa;
   }
 
   .mobile-sidebar-sheet .folder-delete-btn {
@@ -452,7 +452,7 @@
 
   .mobile-fab-trigger {
     @apply h-9 w-9 gap-0 rounded-full p-0 text-[0px];
-    box-shadow: 0 14px 30px rgba(37, 99, 235, 0.28);
+    box-shadow: 0 14px 30px rgba(42, 64, 138, 0.28);
     transition: transform 180ms var(--ease-spring), box-shadow var(--dur-fast) var(--ease-out-soft);
   }
 

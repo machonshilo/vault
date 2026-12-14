@@ -106,7 +106,7 @@
 .backup-help-trigger {
   @apply inline-flex h-[22px] w-[22px] shrink-0 cursor-pointer items-center justify-center rounded-full p-0 text-[13px] font-extrabold leading-none;
   border: 1px solid #bfd1f3;
-  background: #eef4ff;
+  background: #f3f5fa;
   color: var(--primary-hover);
 }
 
@@ -242,14 +242,14 @@
 }
 
 .backup-destination-item:hover {
-  border-color: #93c5fd;
+  border-color: #b0bfec;
   background: #f8fbff;
 }
 
 .backup-destination-item.active {
   border-color: var(--primary);
   background: #eff6ff;
-  box-shadow: 0 0 0 1px rgba(37, 99, 235, 0.08);
+  box-shadow: 0 0 0 1px rgba(42, 64, 138, 0.08);
 }
 
 .backup-destination-top {
@@ -965,7 +965,7 @@
 
 .log-mode-option.active {
   background: #ffffff;
-  color: #1d4ed8;
+  color: #233671;
   box-shadow: 0 1px 4px rgba(15, 23, 42, 0.12);
 }
 
@@ -1082,9 +1082,9 @@
 
 .log-row:hover,
 .log-row.active {
-  border-color: #93c5fd;
+  border-color: #b0bfec;
   background: #f8fbff;
-  box-shadow: 0 10px 22px rgba(37, 99, 235, 0.08);
+  box-shadow: 0 10px 22px rgba(42, 64, 138, 0.08);
 }
 
 .log-row-icon {
@@ -1093,7 +1093,7 @@
 
 .log-category-auth {
   background: #eff6ff;
-  color: #1d4ed8;
+  color: #233671;
 }
 
 .log-category-security {
@@ -1135,8 +1135,8 @@
 }
 
 .log-level-info {
-  background: #eef4ff;
-  color: #1d4ed8;
+  background: #f3f5fa;
+  color: #233671;
 }
 
 .log-level-warn {
@@ -1735,7 +1735,7 @@
 }
 
 .star-on {
-  background: #eef4ff;
+  background: #f3f5fa;
 }
 
 .detail-actions {
