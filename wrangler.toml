@@ -1,6 +1,15 @@
-name = "nodewarden"
+name = "vault"
 main = "src/index.ts"
 compatibility_date = "2024-01-01"
+workers_dev = false
+preview_urls = false
+
+routes = [
+  { pattern = "vault.machonshilo.org", custom_domain = true }
+]
+
+[observability]
+enabled = true
 
 [build]
 command = "npm run build"

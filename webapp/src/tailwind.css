@@ -1,5 +1,6 @@
 @import 'tailwindcss' source(none);
 @import './styles.css';
+@import './styles/brand.css';
 
 @source '../index.html';
 @source './**/*.{ts,tsx}';
